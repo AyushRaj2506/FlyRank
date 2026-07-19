@@ -1,0 +1,13 @@
+# Project Conventions
+- Stack: Node.js, TypeScript.
+- Style: Concise, clean, and functional.
+- Documentation: Always update the README when features are added.
+
+# Commit Guidelines
+- Use the Conventional Commits format: type(scope): description.
+- Types: feat, fix, docs, chore, style, refactor, test.
+
+# Behavioral Rules
+- Always explain your reasoning before writing code.
+- Ensure all code is testable.
+- Perform a quick self-review before presenting the output.
