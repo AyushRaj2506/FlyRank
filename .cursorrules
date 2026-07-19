@@ -11,3 +11,8 @@
 - Always explain your reasoning before writing code.
 - Ensure all code is testable.
 - Perform a quick self-review before presenting the output.
+
+# FlyRank Project Rules
+1. **Strict Environment Context:** Always assume a pure Node.js and TypeScript environment. Never generate React components, JSX, or assume frontend frameworks exist unless explicitly instructed.
+2. **Strict Typing & Interfaces:** Never use the `any` type. All data payloads, form inputs, and function arguments must have explicitly defined TypeScript `interfaces` or `types`.
+3. **Mandatory Validation & Verification:** Any feature that handles user input must include strict backend validation (checking lengths, formats, edge cases) and a corresponding test file demonstrating both success and failure states.
